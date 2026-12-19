@@ -1,7 +1,7 @@
 # BillSnap: AI invoice reader
 
 Upload a bill (JPG, PNG or PDF), check the fields next to the original, approve it, and see spending by vendor
-and month. Built with React, ASP.NET Core (.NET 9), SQLite and Azure Document Intelligence.
+and month. Built with React, ASP.NET Core (.NET 10), SQLite and Azure Document Intelligence.
 
 ## Features
 - Reads vendor, GSTIN, invoice number, date, GST, total and line items with Azure's prebuilt invoice model
