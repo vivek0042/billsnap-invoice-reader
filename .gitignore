@@ -1,0 +1,9 @@
+node_modules/
+bin/
+obj/
+api/wwwroot/
+*.db
+*.db-shm
+*.db-wal
+.env*
+api/appsettings.*.json
